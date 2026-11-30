@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Violette</title>
         <item>
+            <title>1.6.4</title>
+            <pubDate>Mon, 30 Nov 2026 17:10:32 +0900</pubDate>
+            <sparkle:version>100000329</sparkle:version>
+            <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/tamekuniz/violette-web/releases/download/v1.6.4/Violette.zip" length="18813929" type="application/octet-stream" sparkle:edSignature="ZJBLDeLTlq0jpOpcUe74IcB7lysa1VIWSc3NvuqnnHK0eU8v7vhNFTRbcHEGT7mbwDVZiD6wrfL8hLzE81SfBQ=="/>
+        </item>
+        <item>
             <title>1.6.3</title>
             <pubDate>Sun, 29 Nov 2026 09:31:16 +0900</pubDate>
             <sparkle:version>100000325</sparkle:version>
@@ -88,6 +96,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +tInDfecNdurltCSMW2xWL/Z3vbkubC0ekH56ZpG8C9JOyhqW3goOGT8qhVCVsJyr6aNwElMkFOAq/dW5bwlDw==
-length: 6504
+edSignature: /cbzzioYHr3AJNPHrVIpH5SwTcNoJnTmUfnOeTkOLXZRaxueSu4N8AUTeqcPUX8ryc12xBEblr1g8ArAoZXJDA==
+length: 7113
 -->
