@@ -91,7 +91,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>100000289</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/tmknzz/violette-web/releases/download/v1.0.1/Violette.zip" length="15111572" type="application/octet-stream" sparkle:edSignature="7yeh8uXZrtjS/H+Gh3cwqhuR2xjyGEkA4RA2pECrsQBts6UgeWCwVaUcH76cWUMH1dBMCF5nJGY47nNzpPecCQ=="/>
+            <enclosure url="https://github.com/tamekuniz/violette-web/releases/download/v1.0.1/Violette.zip" length="15111572" type="application/octet-stream" sparkle:edSignature="7yeh8uXZrtjS/H+Gh3cwqhuR2xjyGEkA4RA2pECrsQBts6UgeWCwVaUcH76cWUMH1dBMCF5nJGY47nNzpPecCQ=="/>
         </item>
         <item>
             <title>1.0</title>
@@ -99,7 +99,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>100000286</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/tmknzz/violette-web/releases/download/v1.0/Violette.zip" length="15111587" type="application/octet-stream" sparkle:edSignature="TJbk5+A9v4d3pjQziK6VSp4SbLCICgBdQ/6euIvO0Sx1FKIhN4+09sjFVd36PCG/DPsNgeQ1dNVtF1j9+bB8DQ=="/>
+            <enclosure url="https://github.com/tamekuniz/violette-web/releases/download/v1.0/Violette.zip" length="15111587" type="application/octet-stream" sparkle:edSignature="TJbk5+A9v4d3pjQziK6VSp4SbLCICgBdQ/6euIvO0Sx1FKIhN4+09sjFVd36PCG/DPsNgeQ1dNVtF1j9+bB8DQ=="/>
         </item>
     </channel>
 </rss>
